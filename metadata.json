@@ -1,0 +1,5 @@
+{
+  "name": "Centralized Question Bank Management System",
+  "description": "An AI-powered system for generating syllabus-oriented exam question papers. Features subject selection, automatic generation, history, and theme customization.",
+  "requestFramePermissions": []
+}
